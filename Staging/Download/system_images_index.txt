@@ -1,0 +1,12 @@
+/data/data/com.termux/files/home/.... /sovereign_blade.img
+/data/data/com.termux/files/home/apps/OSI/L1_Physical/Blade_sd.img
+/data/data/com.termux/files/home/apps/OSI/L1_Physical/mnt_external/Sovereign_Mesh/Snapshots/Blade_logic.img
+/data/data/com.termux/files/home/apps/OSI/L1_Physical/mnt_sovereign/pine64-pinephoneA64-2021.10-005/mmcboot.installer.img
+/data/data/com.termux/files/home/apps/OSI/L1_Physical/mnt_sovereign/pine64-pinephoneA64-2021.10-005/shared.disk-image.img
+/data/data/com.termux/files/home/downloads/steg/court_dossier.img
+/data/data/com.termux/files/home/downloads/steg/court_dossier_v2.img
+/data/data/com.termux/files/home/downloads/steg/worker_vault.img
+/data/data/com.termux/files/home/downloads/steg/rolling_vault.img
+/data/data/com.termux/files/home/mnt/osi_vault/OSI_Sovereign.img
+/data/data/com.termux/files/home/Blades/Infra/sovereign_storage.img
+/data/data/com.termux/files/home/noki_project/virtual_nand.img

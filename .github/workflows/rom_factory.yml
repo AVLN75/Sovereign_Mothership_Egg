@@ -1,0 +1,12 @@
+name: Sovereign ROM Factory
+on:
+  repository_dispatch:
+    types: [trigger_build]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build GSI
+        run: echo "Serverless Build Initiated..."
